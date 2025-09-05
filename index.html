@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arena Sync - Gestão Inteligente de Espaços Esportivos</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-container">
+                <div class="logo">
+                    <div class="logo-icon">
+                        <div class="logo-circle">
+                            <div class="logo-bars">
+                                <div class="bar bar-1"></div>
+                                <div class="bar bar-2"></div>
+                                <div class="bar bar-3"></div>
+                            </div>
+                            <div class="soccer-ball"></div>
+                        </div>
+                    </div>
+                    <span class="logo-text">arena sync</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#features">Recursos</a></li>
+                    <li><a href="#benefits">Benefícios</a></li>
+                    <li><a href="#pricing">Preços</a></li>
+                    <li><a href="#contact">Contato</a></li>
+                </ul>
+                <div class="nav-cta">
+                    <button class="btn btn-outline">Entrar</button>
+                    <button class="btn btn-primary">Demonstração</button>
+                </div>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Transforme a gestão dos seus <span class="highlight">espaços esportivos</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Sistema completo para gerenciar reservas, pagamentos, clientes e operações de arenas esportivas. 
+                    Aumente sua receita e otimize seus recursos com tecnologia de ponta.
+                </p>
+                <div class="hero-cta">
+                    <button class="btn btn-primary btn-large">
+                        <i class="fas fa-play"></i>
+                        Ver Demonstração
+                    </button>
+                    <button class="btn btn-outline btn-large">
+                        <i class="fas fa-phone"></i>
+                        Falar com Especialista
+                    </button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">500+</span>
+                        <span class="stat-label">Arenas Ativas</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">50K+</span>
+                        <span class="stat-label">Reservas/Mês</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">98%</span>
+                        <span class="stat-label">Satisfação</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="dashboard-mockup">
+                    <div class="mockup-header">
+                        <div class="mockup-dots">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                        <span class="mockup-title">Arena Sync Dashboard</span>
+                    </div>
+                    <div class="mockup-content">
+                        <div class="mockup-sidebar">
+                            <div class="sidebar-item active">
+                                <i class="fas fa-home"></i>
+                                <span>Dashboard</span>
+                            </div>
+                            <div class="sidebar-item">
+                                <i class="fas fa-calendar"></i>
+                                <span>Reservas</span>
+                            </div>
+                            <div class="sidebar-item">
+                                <i class="fas fa-users"></i>
+                                <span>Clientes</span>
+                            </div>
+                            <div class="sidebar-item">
+                                <i class="fas fa-chart-line"></i>
+                                <span>Relatórios</span>
+                            </div>
+                        </div>
+                        <div class="mockup-main">
+                            <div class="stats-grid">
+                                <div class="stat-card">
+                                    <div class="stat-icon">
+                                        <i class="fas fa-calendar-check"></i>
+                                    </div>
+                                    <div class="stat-info">
+                                        <span class="stat-value">127</span>
+                                        <span class="stat-desc">Reservas Hoje</span>
+                                    </div>
+                                </div>
+                                <div class="stat-card">
+                                    <div class="stat-icon">
+                                        <i class="fas fa-dollar-sign"></i>
+                                    </div>
+                                    <div class="stat-info">
+                                        <span class="stat-value">R$ 8.4K</span>
+                                        <span class="stat-desc">Receita Hoje</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="chart-placeholder">
+                                <div class="chart-bars">
+                                    <div class="chart-bar" style="height: 60%"></div>
+                                    <div class="chart-bar" style="height: 80%"></div>
+                                    <div class="chart-bar" style="height: 45%"></div>
+                                    <div class="chart-bar" style="height: 90%"></div>
+                                    <div class="chart-bar" style="height: 70%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Recursos que fazem a diferença</h2>
+                <p class="section-subtitle">
+                    Tudo que você precisa para gerenciar sua arena esportiva de forma profissional e eficiente
+                </p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-calendar-alt"></i>
+                    </div>
+                    <h3 class="feature-title">Sistema de Reservas</h3>
+                    <p class="feature-description">
+                        Calendário inteligente com reservas online, confirmações automáticas e gestão de horários em tempo real.
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-credit-card"></i>
+                    </div>
+                    <h3 class="feature-title">Pagamentos Integrados</h3>
+                    <p class="feature-description">
+                        Aceite pagamentos online, PIX, cartão e boleto. Controle financeiro completo com relatórios detalhados.
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3 class="feature-title">Gestão de Clientes</h3>
+                    <p class="feature-description">
+                        CRM integrado para gerenciar clientes, histórico de reservas, programas de fidelidade e comunicação.
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-bar"></i>
+                    </div>
+                    <h3 class="feature-title">Relatórios Avançados</h3>
+                    <p class="feature-description">
+                        Dashboards com métricas importantes, análise de ocupação, receita e performance da sua arena.
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3 class="feature-title">App Mobile</h3>
+                    <p class="feature-description">
+                        Aplicativo para clientes fazerem reservas e para você gerenciar sua arena de qualquer lugar.
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-cog"></i>
+                    </div>
+                    <h3 class="feature-title">Automação Inteligente</h3>
+                    <p class="feature-description">
+                        Lembretes automáticos, confirmações, cobranças recorrentes e integração com sistemas externos.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section id="benefits" class="benefits">
+        <div class="container">
+            <div class="benefits-content">
+                <div class="benefits-text">
+                    <h2 class="section-title">Por que escolher o Arena Sync?</h2>
+                    <div class="benefit-list">
+                        <div class="benefit-item">
+                            <div class="benefit-icon">
+                                <i class="fas fa-arrow-up"></i>
+                            </div>
+                            <div class="benefit-content">
+                                <h3>Aumente sua receita em até 40%</h3>
+                                <p>Otimize a ocupação dos seus espaços e reduza cancelamentos com nosso sistema inteligente.</p>
+                            </div>
+                        </div>
+                        <div class="benefit-item">
+                            <div class="benefit-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="benefit-content">
+                                <h3>Economize 10 horas por semana</h3>
+                                <p>Automatize processos manuais e foque no que realmente importa: seus clientes.</p>
+                            </div>
+                        </div>
+                        <div class="benefit-item">
+                            <div class="benefit-icon">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <div class="benefit-content">
+                                <h3>Segurança e confiabilidade</h3>
+                                <p>Dados protegidos com criptografia de nível bancário e backup automático na nuvem.</p>
+                            </div>
+                        </div>
+                        <div class="benefit-item">
+                            <div class="benefit-icon">
+                                <i class="fas fa-headset"></i>
+                            </div>
+                            <div class="benefit-content">
+                                <h3>Suporte especializado</h3>
+                                <p>Equipe técnica dedicada para ajudar você a maximizar os resultados do seu negócio.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="benefits-visual">
+                    <div class="phone-mockup">
+                        <div class="phone-screen">
+                            <div class="app-header">
+                                <div class="app-logo">
+                                    <div class="mini-logo"></div>
+                                    <span>Arena Sync</span>
+                                </div>
+                            </div>
+                            <div class="app-content">
+                                <div class="quick-stats">
+                                    <div class="quick-stat">
+                                        <span class="quick-number">15</span>
+                                        <span class="quick-label">Reservas</span>
+                                    </div>
+                                    <div class="quick-stat">
+                                        <span class="quick-number">R$ 2.1K</span>
+                                        <span class="quick-label">Hoje</span>
+                                    </div>
+                                </div>
+                                <div class="recent-bookings">
+                                    <h4>Reservas Recentes</h4>
+                                    <div class="booking-item">
+                                        <div class="booking-time">14:00</div>
+                                        <div class="booking-details">
+                                            <span class="booking-court">Quadra 1</span>
+                                            <span class="booking-client">João Silva</span>
+                                        </div>
+                                    </div>
+                                    <div class="booking-item">
+                                        <div class="booking-time">15:30</div>
+                                        <div class="booking-details">
+                                            <span class="booking-court">Quadra 2</span>
+                                            <span class="booking-client">Maria Santos</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Planos que cabem no seu bolso</h2>
+                <p class="section-subtitle">
+                    Escolha o plano ideal para o tamanho da sua arena
+                </p>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3 class="plan-name">Starter</h3>
+                        <div class="plan-price">
+                            <span class="currency">R$</span>
+                            <span class="amount">97</span>
+                            <span class="period">/mês</span>
+                        </div>
+                        <p class="plan-description">Perfeito para arenas pequenas</p>
+                    </div>
+                    <ul class="plan-features">
+                        <li><i class="fas fa-check"></i> Até 2 quadras</li>
+                        <li><i class="fas fa-check"></i> 100 reservas/mês</li>
+                        <li><i class="fas fa-check"></i> Sistema de pagamentos</li>
+                        <li><i class="fas fa-check"></i> App mobile básico</li>
+                        <li><i class="fas fa-check"></i> Suporte por email</li>
+                    </ul>
+                    <button class="btn btn-outline btn-full">Começar Agora</button>
+                </div>
+                <div class="pricing-card featured">
+                    <div class="popular-badge">Mais Popular</div>
+                    <div class="pricing-header">
+                        <h3 class="plan-name">Professional</h3>
+                        <div class="plan-price">
+                            <span class="currency">R$</span>
+                            <span class="amount">197</span>
+                            <span class="period">/mês</span>
+                        </div>
+                        <p class="plan-description">Ideal para arenas médias</p>
+                    </div>
+                    <ul class="plan-features">
+                        <li><i class="fas fa-check"></i> Até 5 quadras</li>
+                        <li><i class="fas fa-check"></i> Reservas ilimitadas</li>
+                        <li><i class="fas fa-check"></i> CRM completo</li>
+                        <li><i class="fas fa-check"></i> Relatórios avançados</li>
+                        <li><i class="fas fa-check"></i> Integrações</li>
+                        <li><i class="fas fa-check"></i> Suporte prioritário</li>
+                    </ul>
+                    <button class="btn btn-primary btn-full">Começar Agora</button>
+                </div>
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3 class="plan-name">Enterprise</h3>
+                        <div class="plan-price">
+                            <span class="currency">R$</span>
+                            <span class="amount">397</span>
+                            <span class="period">/mês</span>
+                        </div>
+                        <p class="plan-description">Para grandes complexos</p>
+                    </div>
+                    <ul class="plan-features">
+                        <li><i class="fas fa-check"></i> Quadras ilimitadas</li>
+                        <li><i class="fas fa-check"></i> Multi-unidades</li>
+                        <li><i class="fas fa-check"></i> API personalizada</li>
+                        <li><i class="fas fa-check"></i> Treinamento dedicado</li>
+                        <li><i class="fas fa-check"></i> Gerente de conta</li>
+                        <li><i class="fas fa-check"></i> Suporte 24/7</li>
+                    </ul>
+                    <button class="btn btn-outline btn-full">Falar com Vendas</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">Pronto para transformar sua arena?</h2>
+                <p class="cta-subtitle">
+                    Junte-se a centenas de arenas que já aumentaram sua receita com o Arena Sync
+                </p>
+                <div class="cta-buttons">
+                    <button class="btn btn-primary btn-large">
+                        <i class="fas fa-rocket"></i>
+                        Começar Teste Grátis
+                    </button>
+                    <button class="btn btn-outline btn-large">
+                        <i class="fas fa-calendar"></i>
+                        Agendar Demonstração
+                    </button>
+                </div>
+                <p class="cta-note">
+                    <i class="fas fa-shield-alt"></i>
+                    Teste grátis por 14 dias • Sem compromisso • Cancele quando quiser
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <div class="logo-icon">
+                            <div class="logo-circle">
+                                <div class="logo-bars">
+                                    <div class="bar bar-1"></div>
+                                    <div class="bar bar-2"></div>
+                                    <div class="bar bar-3"></div>
+                                </div>
+                                <div class="soccer-ball"></div>
+                            </div>
+                        </div>
+                        <span class="logo-text">arena sync</span>
+                    </div>
+                    <p class="footer-description">
+                        A plataforma mais completa para gestão de espaços esportivos no Brasil.
+                    </p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Produto</h4>
+                        <ul>
+                            <li><a href="#features">Recursos</a></li>
+                            <li><a href="#pricing">Preços</a></li>
+                            <li><a href="#">Integrações</a></li>
+                            <li><a href="#">API</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Empresa</h4>
+                        <ul>
+                            <li><a href="#">Sobre</a></li>
+                            <li><a href="#">Blog</a></li>
+                            <li><a href="#">Carreiras</a></li>
+                            <li><a href="#">Imprensa</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Suporte</h4>
+                        <ul>
+                            <li><a href="#">Central de Ajuda</a></li>
+                            <li><a href="#">Documentação</a></li>
+                            <li><a href="#">Status</a></li>
+                            <li><a href="#contact">Contato</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Legal</h4>
+                        <ul>
+                            <li><a href="#">Privacidade</a></li>
+                            <li><a href="#">Termos</a></li>
+                            <li><a href="#">Cookies</a></li>
+                            <li><a href="#">LGPD</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Arena Sync. Todos os direitos reservados.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
